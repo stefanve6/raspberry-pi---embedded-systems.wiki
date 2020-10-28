@@ -1,0 +1,3 @@
+Uitleg over de schakelingen, aansluiting camera, ...
+
+[Homepage](https://github.com/stefanve6/raspberry-pi---embedded-systems/wiki)
