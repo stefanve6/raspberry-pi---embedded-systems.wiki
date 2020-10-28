@@ -2,7 +2,9 @@
 Hier geven we een korte uitleg over het project
 
 ## onderdelen
-oplijsting
+korte oplijsting
+
+
 
 ## Opbouw
 Hoe is de installatie opgebouwd (schema, ...)
