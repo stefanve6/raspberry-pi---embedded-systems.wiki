@@ -7,7 +7,9 @@ korte oplijsting
 [Link naar sub pagina met informatie over de onderdelen](https://github.com/stefanve6/raspberry-pi---embedded-systems/wiki/Hardware)
 
 ## Opbouw
-Hoe is de installatie opgebouwd (schema, ...)
+Korte beschrijving hoe is de installatie opgebouwd (schema, ...)
+
+[Opbouw](https://github.com/stefanve6/raspberry-pi---embedded-systems/wiki/Opbouw)
 
 ## Het programma
 Python programma korte beschrijving
