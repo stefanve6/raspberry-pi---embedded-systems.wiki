@@ -8,4 +8,4 @@ information about hardware
 
 
 
-[Back to main page](https://github.com/stefanve6/raspberry-pi---embedded-systems/wiki/Hardware)
+[Back to main page](https://github.com/stefanve6/raspberry-pi---embedded-systems/wiki)
