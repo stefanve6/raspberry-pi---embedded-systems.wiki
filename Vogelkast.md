@@ -5,7 +5,6 @@ Hier geven we een korte uitleg over het project
 korte oplijsting
 
 
-
 ## Opbouw
 Hoe is de installatie opgebouwd (schema, ...)
 
