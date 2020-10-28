@@ -3,7 +3,7 @@ Hier geven we een korte uitleg over het project
 
 ## onderdelen
 korte oplijsting
-
+[Link naar sub pagina met informatie over de onderdelen](https://github.com/stefanve6/raspberry-pi---embedded-systems/wiki/Hardware)
 
 ## Opbouw
 Hoe is de installatie opgebouwd (schema, ...)
