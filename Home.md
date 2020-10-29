@@ -27,5 +27,6 @@ Waarom file sharing en owncloud gebruiken
 ## Wifi netwerk
 Waarom wifi netwerk 
 
+##script
 Uitleg dat ze kunnen kiezen meoilijk of makkelijk en de verschillen
 Script 
