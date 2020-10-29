@@ -16,6 +16,8 @@ Korte beschrijving hoe is de installatie opgebouwd (schema, ...)
 
 [Link naar Opbouw](https://github.com/stefanve6/raspberry-pi---embedded-systems/wiki/Opbouw)
 
+# Installatie 
+
 ## Het programma
 Python programma korte beschrijving
 
@@ -25,7 +27,5 @@ Waarom file sharing en owncloud gebruiken
 ## Wifi netwerk
 Waarom wifi netwerk 
 
-## Installatie 
 Uitleg dat ze kunnen kiezen meoilijk of makkelijk en de verschillen
 Script 
-stappenplan
