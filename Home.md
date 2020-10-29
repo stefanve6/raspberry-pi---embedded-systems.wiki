@@ -1,3 +1,5 @@
+[test](https://github.com/stefanve6/raspberry-pi---embedded-systems/wiki/test)
+
 # Welcome
 Hier geven we een korte uitleg over het project
 
