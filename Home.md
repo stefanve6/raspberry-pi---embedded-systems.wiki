@@ -3,6 +3,9 @@ Hier geven we een korte uitleg over het project
 
 ## onderdelen
 korte oplijsting
+- Rasberry pi
+- Camera module
+- ...
 
 [Link naar sub pagina met informatie over de onderdelen](https://github.com/stefanve6/raspberry-pi---embedded-systems/wiki/Hardware)
 
